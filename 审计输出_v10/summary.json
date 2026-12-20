@@ -1,0 +1,47 @@
+{
+  "ruleset": "1.0",
+  "sha256": "fd0e8ff31057f2d86248d8eb243cf41f2625f51d2e3b6f744091cb8e7f6967ca",
+  "counts": {
+    "datasets": 20000,
+    "accessible": 8280,
+    "accessible_empty_list": 3032,
+    "datasets_with_entries": 15158,
+    "empty_lists": 4842,
+    "populated_lists_without_url": 0,
+    "with_url_undeclared_license": 11094,
+    "entries": 78860,
+    "size_null": 49776,
+    "size_zero": 220,
+    "raw_same_dataset_groups": 221,
+    "raw_repeated_urls": 3763,
+    "raw_repeated_url_entries": 11734,
+    "raw_shared_urls": 3548,
+    "raw_shared_url_entries": 7449,
+    "shared_url_groups": 3545,
+    "shared_url_entries": 7443,
+    "confirmed_redundant_entries": 4414
+  },
+  "format_states": {
+    "null": 43023,
+    "review": 1730,
+    "empty": 11426,
+    "mapped": 22681
+  },
+  "license_states": {
+    "placeholder": 1156,
+    "review": 2689,
+    "mapped": 2474,
+    "explicit_unrestricted": 6,
+    "undeclared": 13675
+  },
+  "static_grades": {
+    "需交互": 33630,
+    "可直接下载": 17880,
+    "待核验": 27329,
+    "链接畸形": 21
+  },
+  "baseline_grades": {
+    "可直接下载": 78848,
+    "链接畸形": 12
+  }
+}

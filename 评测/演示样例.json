@@ -1,0 +1,15 @@
+{
+  "format": {
+    "dataset_id": "usgs_00641a6111aa",
+    "format_raw": "NC"
+  },
+  "license": {
+    "dataset_id": "gbif_001a6ec8e787",
+    "license_raw": "http://creativecommons.org/licenses/by/4.0/legalcode"
+  },
+  "duplicate": {
+    "dataset_id": "dcat_00025a7c6214",
+    "entry_index": 1,
+    "duplicate_of_index": 0
+  }
+}

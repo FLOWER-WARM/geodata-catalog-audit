@@ -1,0 +1,56 @@
+lid,stratum,dataset_id,license_raw,gold_license,gold_state
+L01,mapped,zenodo_18b4f207be1f,cc-by-4.0,CC-BY-4.0,mapped
+L02,mapped,zenodo_27418bc8e65c,cc-by-4.0,CC-BY-4.0,mapped
+L03,mapped,zenodo_1ffe18c5df24,cc-by-4.0,CC-BY-4.0,mapped
+L04,mapped,zenodo_0697a7cbd161,cc-by-4.0,CC-BY-4.0,mapped
+L05,mapped,zenodo_2dfacf2c37bc,cc-by-4.0,CC-BY-4.0,mapped
+L06,mapped,zenodo_046265600912,cc-by-4.0,CC-BY-4.0,mapped
+L07,mapped,zenodo_0cfa7c79fcd8,cc-by-4.0,CC-BY-4.0,mapped
+L08,mapped,zenodo_1ff3aebdcde5,cc-by-4.0,CC-BY-4.0,mapped
+L09,mapped,zenodo_2b7033c241a9,cc-by-4.0,CC-BY-4.0,mapped
+L10,mapped,zenodo_12389eef01d4,cc-by-4.0,CC-BY-4.0,mapped
+L11,mapped,zenodo_1b75b7ad89bb,cc-by-4.0,CC-BY-4.0,mapped
+L12,mapped,csw_2b1b48d23f2c,Creative Commons Attribution 4.0 International,CC-BY-4.0,mapped
+L13,mapped,zenodo_2a73c81f6cb0,cc-by-4.0,CC-BY-4.0,mapped
+L14,mapped,zenodo_27e17bb633bf,cc-by-4.0,CC-BY-4.0,mapped
+L15,mapped,zenodo_301bce3b6939,cc-by-4.0,CC-BY-4.0,mapped
+L16,mapped,zenodo_124f3093947b,cc-by-4.0,CC-BY-4.0,mapped
+L17,mapped,zenodo_0172781df6b7,cc-by-4.0,CC-BY-4.0,mapped
+L18,mapped,zenodo_256d6713f570,cc-by-4.0,CC-BY-4.0,mapped
+L19,mapped,zenodo_483ea884440d,cc-by-4.0,CC-BY-4.0,mapped
+L20,mapped,zenodo_1aa9e7577219,cc-by-4.0,CC-BY-4.0,mapped
+L21,mapped,zenodo_22922983a5aa,cc-by-4.0,CC-BY-4.0,mapped
+L22,mapped,zenodo_2e05f9889fab,cc-by-4.0,CC-BY-4.0,mapped
+L23,mapped,zenodo_2114ca7e639b,cc-by-4.0,CC-BY-4.0,mapped
+L24,mapped,zenodo_093fb4cde176,cc-by-4.0,CC-BY-4.0,mapped
+L25,mapped,zenodo_0bba5f721f6d,cc-by-4.0,CC-BY-4.0,mapped
+L26,review,csw_0dc374666141,otherRestrictions,OTHER-RESTRICTIONS,other_restrictions
+L27,review,pangaea_1706415c8a33,CC-BY-3.0: Creative Commons Attribution 3.0 Unported,CC-BY-3.0,mapped
+L28,review,csw_32a2c70df880,otherRestrictions,OTHER-RESTRICTIONS,other_restrictions
+L29,review,csw_64cdcd24d727,otherRestrictions,OTHER-RESTRICTIONS,other_restrictions
+L30,review,gbif_10a329c0830c,http://creativecommons.org/licenses/by/4.0/legalcode,CC-BY-4.0,mapped
+L31,review,gbif_08a004806296,http://creativecommons.org/licenses/by/4.0/legalcode,CC-BY-4.0,mapped
+L32,review,gbif_2b02b7806d73,http://creativecommons.org/licenses/by-nc/4.0/legalcode,CC-BY-NC-4.0,mapped
+L33,review,gbif_036b87cb10b8,http://creativecommons.org/publicdomain/zero/1.0/legalcode,CC0-1.0,mapped
+L34,review,csw_fc7aaad2873a,otherRestrictions,OTHER-RESTRICTIONS,other_restrictions
+L35,review,csw_2154009b65dc,otherRestrictions,OTHER-RESTRICTIONS,other_restrictions
+L36,review,gbif_2e873dce6705,http://creativecommons.org/licenses/by/4.0/legalcode,CC-BY-4.0,mapped
+L37,review,usgs_001e6c199457,"Any use of trade, firm, or product names is for descriptive purposes only and does not imply endorsement by the U.S. Government.",,review
+L38,review,gbif_20fa080b083f,http://creativecommons.org/publicdomain/zero/1.0/legalcode,CC0-1.0,mapped
+L39,review,gbif_26bea3d2cba7,http://creativecommons.org/licenses/by-nc/4.0/legalcode,CC-BY-NC-4.0,mapped
+L40,review,csw_72523ff0c340,otherRestrictions,OTHER-RESTRICTIONS,other_restrictions
+L41,review,csw_19536e629ccc,otherRestrictions,OTHER-RESTRICTIONS,other_restrictions
+L42,review,gbif_250f6dc5bfce,http://creativecommons.org/licenses/by-nc/4.0/legalcode,CC-BY-NC-4.0,mapped
+L43,review,zenodo_0c7886aa4486,cc-zero,CC0-1.0,mapped
+L44,review,zenodo_10cde9255df2,mit-license,MIT,mapped
+L45,review,zenodo_1d7bd2d44c7f,mit-license,MIT,mapped
+L46,review,zenodo_0e3836e9fee0,cc-zero,CC0-1.0,mapped
+L47,review,csw_332b08cad867,otherRestrictions,OTHER-RESTRICTIONS,other_restrictions
+L48,review,usgs_2e0f321493ce,This work is marked with the Creative Commons Zero v1.0 Universal (CC0-1.0) public domain dedication; https://creativecommons.org/publicdomain/zero/1.0/. ,CC0-1.0,mapped
+L49,review,gbif_32c302470745,http://creativecommons.org/licenses/by/4.0/legalcode,CC-BY-4.0,mapped
+L50,review,csw_862456cb5c85,otherRestrictions,OTHER-RESTRICTIONS,other_restrictions
+L51,placeholder,csw_0bdf88a765a4,license,,placeholder
+L52,placeholder,csw_163df8c7878e,license,,placeholder
+L53,placeholder,csw_05029961f5c2,license,,placeholder
+L54,placeholder,csw_691495aefbad,license,,placeholder
+L55,placeholder,csw_08b173d60b8c,license,,placeholder

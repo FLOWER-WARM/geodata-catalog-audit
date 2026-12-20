@@ -1,0 +1,1478 @@
+{
+  "holdout": {
+    "n": 30,
+    "support": {
+      "可直接下载": 25,
+      "需交互": 5
+    },
+    "baseline": {
+      "correct": 25,
+      "errors": [
+        {
+          "id": "H04",
+          "expected": "需交互",
+          "actual": "可直接下载"
+        },
+        {
+          "id": "H13",
+          "expected": "需交互",
+          "actual": "可直接下载"
+        },
+        {
+          "id": "H17",
+          "expected": "需交互",
+          "actual": "可直接下载"
+        },
+        {
+          "id": "H26",
+          "expected": "需交互",
+          "actual": "可直接下载"
+        },
+        {
+          "id": "H29",
+          "expected": "需交互",
+          "actual": "可直接下载"
+        }
+      ]
+    },
+    "v1.0": {
+      "correct": 11,
+      "errors": [
+        {
+          "id": "H01",
+          "expected": "可直接下载",
+          "actual": "需交互"
+        },
+        {
+          "id": "H02",
+          "expected": "可直接下载",
+          "actual": "需交互"
+        },
+        {
+          "id": "H03",
+          "expected": "可直接下载",
+          "actual": "需交互"
+        },
+        {
+          "id": "H04",
+          "expected": "需交互",
+          "actual": "待核验"
+        },
+        {
+          "id": "H05",
+          "expected": "可直接下载",
+          "actual": "需交互"
+        },
+        {
+          "id": "H07",
+          "expected": "可直接下载",
+          "actual": "待核验"
+        },
+        {
+          "id": "H08",
+          "expected": "可直接下载",
+          "actual": "待核验"
+        },
+        {
+          "id": "H09",
+          "expected": "可直接下载",
+          "actual": "待核验"
+        },
+        {
+          "id": "H11",
+          "expected": "可直接下载",
+          "actual": "需交互"
+        },
+        {
+          "id": "H15",
+          "expected": "可直接下载",
+          "actual": "需交互"
+        },
+        {
+          "id": "H16",
+          "expected": "可直接下载",
+          "actual": "待核验"
+        },
+        {
+          "id": "H18",
+          "expected": "可直接下载",
+          "actual": "需交互"
+        },
+        {
+          "id": "H20",
+          "expected": "可直接下载",
+          "actual": "需交互"
+        },
+        {
+          "id": "H21",
+          "expected": "可直接下载",
+          "actual": "需交互"
+        },
+        {
+          "id": "H22",
+          "expected": "可直接下载",
+          "actual": "需交互"
+        },
+        {
+          "id": "H24",
+          "expected": "可直接下载",
+          "actual": "需交互"
+        },
+        {
+          "id": "H25",
+          "expected": "可直接下载",
+          "actual": "需交互"
+        },
+        {
+          "id": "H26",
+          "expected": "需交互",
+          "actual": "待核验"
+        },
+        {
+          "id": "H28",
+          "expected": "可直接下载",
+          "actual": "待核验"
+        }
+      ]
+    },
+    "v1.1": {
+      "correct": 29,
+      "errors": [
+        {
+          "id": "H04",
+          "expected": "需交互",
+          "actual": "待核验"
+        }
+      ]
+    }
+  },
+  "summary_v10": {
+    "ruleset": "1.0",
+    "sha256": "fd0e8ff31057f2d86248d8eb243cf41f2625f51d2e3b6f744091cb8e7f6967ca",
+    "counts": {
+      "datasets": 20000,
+      "accessible": 8280,
+      "accessible_empty_list": 3032,
+      "datasets_with_entries": 15158,
+      "empty_lists": 4842,
+      "populated_lists_without_url": 0,
+      "with_url_undeclared_license": 11094,
+      "entries": 78860,
+      "size_null": 49776,
+      "size_zero": 220,
+      "raw_same_dataset_groups": 221,
+      "raw_repeated_urls": 3763,
+      "raw_repeated_url_entries": 11734,
+      "raw_shared_urls": 3548,
+      "raw_shared_url_entries": 7449,
+      "shared_url_groups": 3545,
+      "shared_url_entries": 7443,
+      "confirmed_redundant_entries": 4414
+    },
+    "format_states": {
+      "null": 43023,
+      "review": 1730,
+      "empty": 11426,
+      "mapped": 22681
+    },
+    "license_states": {
+      "placeholder": 1156,
+      "review": 2689,
+      "mapped": 2474,
+      "explicit_unrestricted": 6,
+      "undeclared": 13675
+    },
+    "static_grades": {
+      "需交互": 33630,
+      "可直接下载": 17880,
+      "待核验": 27329,
+      "链接畸形": 21
+    },
+    "baseline_grades": {
+      "可直接下载": 78848,
+      "链接畸形": 12
+    }
+  },
+  "summary_v11": {
+    "ruleset": "1.1",
+    "sha256": "fd0e8ff31057f2d86248d8eb243cf41f2625f51d2e3b6f744091cb8e7f6967ca",
+    "counts": {
+      "datasets": 20000,
+      "accessible": 8280,
+      "accessible_empty_list": 3032,
+      "datasets_with_entries": 15158,
+      "empty_lists": 4842,
+      "populated_lists_without_url": 0,
+      "with_url_undeclared_license": 11094,
+      "entries": 78860,
+      "size_null": 49776,
+      "size_zero": 220,
+      "raw_same_dataset_groups": 221,
+      "raw_repeated_urls": 3763,
+      "raw_repeated_url_entries": 11734,
+      "raw_shared_urls": 3548,
+      "raw_shared_url_entries": 7449,
+      "shared_url_groups": 3545,
+      "shared_url_entries": 7443,
+      "confirmed_redundant_entries": 4414
+    },
+    "format_states": {
+      "null": 43023,
+      "review": 233,
+      "empty": 11426,
+      "mapped": 24178
+    },
+    "license_states": {
+      "placeholder": 1168,
+      "other_restrictions": 884,
+      "mapped": 3909,
+      "review": 358,
+      "explicit_unrestricted": 6,
+      "undeclared": 13675
+    },
+    "static_grades": {
+      "需交互": 12743,
+      "可直接下载": 64344,
+      "待核验": 1748,
+      "链接畸形": 21,
+      "需认证": 4
+    },
+    "baseline_grades": {
+      "可直接下载": 78848,
+      "链接畸形": 12
+    }
+  },
+  "entries": {
+    "v1.0": {
+      "accuracy": 0.36,
+      "graded_accuracy": 0.6625,
+      "graded_coverage_sample": 0.5333,
+      "abstentions_sample": 70,
+      "weighted_accuracy": 0.3172,
+      "macro_f1": 0.3924,
+      "per_class": {
+        "可直接下载": {
+          "support": 118,
+          "predicted": 40,
+          "tp": 40,
+          "precision": 1.0,
+          "recall": 0.339,
+          "f1": 0.5063
+        },
+        "需交互": {
+          "support": 20,
+          "predicted": 30,
+          "tp": 6,
+          "precision": 0.2,
+          "recall": 0.3,
+          "f1": 0.24
+        },
+        "需认证": {
+          "support": 4,
+          "predicted": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "链接畸形": {
+          "support": 7,
+          "predicted": 10,
+          "tp": 7,
+          "precision": 0.7,
+          "recall": 1.0,
+          "f1": 0.8235
+        }
+      },
+      "strata": {
+        "可直接下载": {
+          "correct": 40,
+          "n": 40
+        },
+        "待核验": {
+          "correct": 1,
+          "n": 70
+        },
+        "链接畸形": {
+          "correct": 7,
+          "n": 10
+        },
+        "需交互": {
+          "correct": 6,
+          "n": 30
+        }
+      },
+      "population_grades": {
+        "需交互": 33630,
+        "可直接下载": 17880,
+        "待核验": 27329,
+        "链接畸形": 21
+      },
+      "population_coverage": 0.6534
+    },
+    "v1.1": {
+      "accuracy": 0.9733,
+      "graded_accuracy": 0.9797,
+      "graded_coverage_sample": 0.9867,
+      "abstentions_sample": 2,
+      "weighted_accuracy": 0.995,
+      "macro_f1": 0.9281,
+      "per_class": {
+        "可直接下载": {
+          "support": 118,
+          "predicted": 118,
+          "tp": 118,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "需交互": {
+          "support": 20,
+          "predicted": 16,
+          "tp": 16,
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1": 0.8889
+        },
+        "需认证": {
+          "support": 4,
+          "predicted": 4,
+          "tp": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "链接畸形": {
+          "support": 7,
+          "predicted": 10,
+          "tp": 7,
+          "precision": 0.7,
+          "recall": 1.0,
+          "f1": 0.8235
+        }
+      },
+      "strata": {
+        "可直接下载": {
+          "correct": 40,
+          "n": 40
+        },
+        "待核验": {
+          "correct": 69,
+          "n": 70
+        },
+        "链接畸形": {
+          "correct": 7,
+          "n": 10
+        },
+        "需交互": {
+          "correct": 30,
+          "n": 30
+        }
+      },
+      "population_grades": {
+        "需交互": 12743,
+        "可直接下载": 64344,
+        "待核验": 1748,
+        "链接畸形": 21,
+        "需认证": 4
+      },
+      "population_coverage": 0.9778
+    },
+    "baseline": {
+      "accuracy": 0.82,
+      "graded_accuracy": 0.82,
+      "graded_coverage_sample": 1.0,
+      "abstentions_sample": 0,
+      "weighted_accuracy": 0.8354,
+      "macro_f1": 0.4175,
+      "per_class": {
+        "可直接下载": {
+          "support": 118,
+          "predicted": 144,
+          "tp": 118,
+          "precision": 0.8194,
+          "recall": 1.0,
+          "f1": 0.9008
+        },
+        "需交互": {
+          "support": 20,
+          "predicted": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "需认证": {
+          "support": 4,
+          "predicted": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "链接畸形": {
+          "support": 7,
+          "predicted": 6,
+          "tp": 5,
+          "precision": 0.8333,
+          "recall": 0.7143,
+          "f1": 0.7692
+        }
+      },
+      "strata": {
+        "可直接下载": {
+          "correct": 40,
+          "n": 40
+        },
+        "待核验": {
+          "correct": 54,
+          "n": 70
+        },
+        "链接畸形": {
+          "correct": 5,
+          "n": 10
+        },
+        "需交互": {
+          "correct": 24,
+          "n": 30
+        }
+      }
+    },
+    "sample_size": 150,
+    "gold_support": {
+      "可直接下载": 118,
+      "需交互": 20,
+      "链接畸形": 7,
+      "需认证": 4,
+      "待核验": 1
+    },
+    "errors": {
+      "v1.0": [
+        {
+          "sid": "E041",
+          "url": "b0e7c26022a355397d217f82bbff4417a2b8f32f365600da7a7ccd88c6b88b4b",
+          "gold": "可直接下载",
+          "pred": "需交互",
+          "rule": "U05",
+          "note": "文件内容/对象端点"
+        },
+        {
+          "sid": "E042",
+          "url": "9a28f75ff3aa61c0d08a46b2bed2c9b79ff3cb3f31e799488b77a80997aa976e",
+          "gold": "可直接下载",
+          "pred": "需交互",
+          "rule": "U05",
+          "note": "文件内容/对象端点"
+        },
+        {
+          "sid": "E043",
+          "url": "269e1f6f247372c3b0452db0c6b7f620e707803d559148e28105726654cdc286",
+          "gold": "可直接下载",
+          "pred": "需交互",
+          "rule": "U05",
+          "note": "文件内容/对象端点"
+        },
+        {
+          "sid": "E044",
+          "url": "0e51612544c89a70c41100a474df60f83d37bcaedea8e8f87dd3ea73e38ffc0c",
+          "gold": "可直接下载",
+          "pred": "需交互",
+          "rule": "U05",
+          "note": "文件内容/对象端点"
+        },
+        {
+          "sid": "E045",
+          "url": "dde7248ae66b710990505bb8a1df06e58f3971beec863adc4136eb0f18296793",
+          "gold": "可直接下载",
+          "pred": "需交互",
+          "rule": "U05",
+          "note": "文件内容/对象端点"
+        },
+        {
+          "sid": "E046",
+          "url": "57c261134cca51b37d6e781d9fa2d945fe7bb08411e4e31db1acfbb950a35065",
+          "gold": "可直接下载",
+          "pred": "需交互",
+          "rule": "U05",
+          "note": "文件内容/对象端点"
+        },
+        {
+          "sid": "E047",
+          "url": "f7f03fb680213f565c29b7ae17f03ed3bd5bbccb4cb03174c550fdba8d43036e",
+          "gold": "可直接下载",
+          "pred": "需交互",
+          "rule": "U05",
+          "note": "文件内容/对象端点"
+        },
+        {
+          "sid": "E049",
+          "url": "9ac2b4157f3e9a97dec9e99ae8d2a67fc86cdc96893253d1150e8e6e6da6da36",
+          "gold": "可直接下载",
+          "pred": "需交互",
+          "rule": "U05",
+          "note": "文件内容/对象端点"
+        },
+        {
+          "sid": "E051",
+          "url": "bc730929cb674ff7b8084ca3cbd352421170595f63b5d58e3b7a04e38dd52a2b",
+          "gold": "可直接下载",
+          "pred": "需交互",
+          "rule": "U05",
+          "note": "文件内容/对象端点"
+        },
+        {
+          "sid": "E052",
+          "url": "bcfd701d10cbc481e3ba3ae82391fa1ca07d8a7747e0fad519607366abd8fdd9",
+          "gold": "可直接下载",
+          "pred": "需交互",
+          "rule": "U05",
+          "note": "文件内容/对象端点"
+        },
+        {
+          "sid": "E053",
+          "url": "1fd6e1a07dd42ef69c9247ba921c8b5fa3d7bb38c64e9d4dcc8080d685d3fbb4",
+          "gold": "可直接下载",
+          "pred": "需交互",
+          "rule": "U05",
+          "note": "文件内容/对象端点"
+        },
+        {
+          "sid": "E055",
+          "url": "8e1e92b262883bc30a760f9575e9cac23b91ffa45343da08d8d486bd1c7d195d",
+          "gold": "可直接下载",
+          "pred": "需交互",
+          "rule": "U05",
+          "note": "文件内容/对象端点"
+        },
+        {
+          "sid": "E057",
+          "url": "3d092df5014c824d24744d47c64dfe26b2ab9a48649c83287b6d112a77fd270a",
+          "gold": "可直接下载",
+          "pred": "需交互",
+          "rule": "U05",
+          "note": "文件内容/对象端点"
+        },
+        {
+          "sid": "E059",
+          "url": "1279531caaa7d7a8ba2d8407b83e921b97e22663d5116360674d2436c258d879",
+          "gold": "可直接下载",
+          "pred": "需交互",
+          "rule": "U05",
+          "note": "文件内容/对象端点"
+        },
+        {
+          "sid": "E060",
+          "url": "07cc9fd0e8afbc18b4d4264f60bdf56982de9e99b01fff130cd783d7e1b069db",
+          "gold": "可直接下载",
+          "pred": "需交互",
+          "rule": "U05",
+          "note": "文件内容/对象端点"
+        },
+        {
+          "sid": "E061",
+          "url": "6fb8840da63d6cb8208b4550fc2aa7e63a5fe10d9fe65b97a4d4382642cfc557",
+          "gold": "可直接下载",
+          "pred": "需交互",
+          "rule": "U05",
+          "note": "文件内容/对象端点"
+        },
+        {
+          "sid": "E063",
+          "url": "d37bfd566095c40cf2fd7ee0cbef1ef4526cc246b4deba5f6ae3c92693cc4ff5",
+          "gold": "可直接下载",
+          "pred": "需交互",
+          "rule": "U05",
+          "note": "文件内容/对象端点"
+        },
+        {
+          "sid": "E064",
+          "url": "5fef41c68a7790fa4e1df5c07eab9a29408cbd986a7ef4ee39f147396018ef5b",
+          "gold": "可直接下载",
+          "pred": "需交互",
+          "rule": "U05",
+          "note": "文件内容/对象端点"
+        },
+        {
+          "sid": "E065",
+          "url": "a8daef02ecf681f18a5611e79b992615d268426d9283650360c47e0c747e6849",
+          "gold": "可直接下载",
+          "pred": "需交互",
+          "rule": "U05",
+          "note": "文件内容/对象端点"
+        },
+        {
+          "sid": "E066",
+          "url": "58ae338d26b0d0370d24713e94f63967e7a61f5c9582d7c8e8d77a3f6083e8ae",
+          "gold": "可直接下载",
+          "pred": "需交互",
+          "rule": "U05",
+          "note": "文件内容/对象端点"
+        },
+        {
+          "sid": "E067",
+          "url": "755eed340ed0bd968c3551ddbb8ac5991486a5037945d7379860576f29238580",
+          "gold": "可直接下载",
+          "pred": "需交互",
+          "rule": "U05",
+          "note": "文件内容/对象端点"
+        },
+        {
+          "sid": "E068",
+          "url": "aa2f84e1c4e41761316509b12efa5944cfd965f66d10495181523d83573a98b2",
+          "gold": "可直接下载",
+          "pred": "需交互",
+          "rule": "U05",
+          "note": "文件内容/对象端点"
+        },
+        {
+          "sid": "E069",
+          "url": "9bf9e0704b6275aa820b9e1b8ff6cf2d677aed51b40d0630fdd9c39267489a3b",
+          "gold": "可直接下载",
+          "pred": "需交互",
+          "rule": "U05",
+          "note": "文件内容/对象端点"
+        },
+        {
+          "sid": "E070",
+          "url": "b51e714078c3abb879a9b76d739a6fbf27c3597f4621a726673e56f7f753d42c",
+          "gold": "可直接下载",
+          "pred": "需交互",
+          "rule": "U05",
+          "note": "文件内容/对象端点"
+        },
+        {
+          "sid": "E072",
+          "url": "169d6b7d37f9d687b46374fe9a70fe5d91d307273d6be006bbb6c09e32c07990",
+          "gold": "需交互",
+          "pred": "链接畸形",
+          "rule": "U02",
+          "note": "网页归档页，路径内嵌原 URL 属合法写法"
+        },
+        {
+          "sid": "E073",
+          "url": "73f07d7b2b6158a7c9b5c5c15adabdd1ef5ef3e6cc58241ee6c3317eb8a203d0",
+          "gold": "需交互",
+          "pred": "链接畸形",
+          "rule": "U02",
+          "note": "网页归档页，路径内嵌原 URL 属合法写法"
+        },
+        {
+          "sid": "E075",
+          "url": "547ffd17102e7e6640f1df7797a2e13ca75eb719ad4cee48cd41313a48d3a5b4",
+          "gold": "需交互",
+          "pred": "链接畸形",
+          "rule": "U02",
+          "note": "网页归档页，路径内嵌原 URL 属合法写法"
+        },
+        {
+          "sid": "E081",
+          "url": "267e9b7e7fff0e97ec8badf41639dd17b66603aef4e9d77ab707e6bff0699f42",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": ".xls 扩展名"
+        },
+        {
+          "sid": "E082",
+          "url": "1b4196d6e9530d176d433d1a1429bd7fafe4744a0b5f3193cc817b98e4b2731e",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "DataONE resolve 对象端点"
+        },
+        {
+          "sid": "E083",
+          "url": "a762dc6101f6d7986c52e36a11fff53227d32d3dc88fcfccad2fcfd3f8651615",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "ScienceBase file 端点"
+        },
+        {
+          "sid": "E084",
+          "url": "85dbe0fc08408dfd427dc2071e7a4d5e75c3cb4f75c5f8cd930d66c9694a7e96",
+          "gold": "需交互",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "OGC WFS GetCapabilities 服务端点"
+        },
+        {
+          "sid": "E085",
+          "url": "15a7739d323f39d337c852d71af3c6b50659cf0f3be91aeef18a7b3869b305b9",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "DataONE resolve 对象端点"
+        },
+        {
+          "sid": "E086",
+          "url": "179799d67da46efd675ffc2512fa5e766fba10c98c6f746b25fc98a581e8f9df",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "DataONE resolve 对象端点"
+        },
+        {
+          "sid": "E087",
+          "url": "56f0da2bfd382771b2fc0ce49a74963a8bf29b3e73e334cc0e36ea7aa2325c30",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "DataONE resolve 对象端点"
+        },
+        {
+          "sid": "E088",
+          "url": "740b77a775f4f4d857817e89619fa86a4275ba5ab97049303dd0ddd148e94751",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "ScienceBase file 端点"
+        },
+        {
+          "sid": "E089",
+          "url": "c8d87eee5cc43515dc5c6ef1bff4aba4e099f0b17bad17437fa1a80f77e20a32",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "DataONE resolve 对象端点"
+        },
+        {
+          "sid": "E090",
+          "url": "16fa7c8fe4164851fd6e57197b9a0461c1e1796229dfdc86fb3ce7e5e60d4c92",
+          "gold": "需交互",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "政府网站专题页"
+        },
+        {
+          "sid": "E091",
+          "url": "7268340bb9d61cbbc7ab0f916a85f98d0141588dead166df2a727e06fdbc2501",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "ScienceBase file 端点"
+        },
+        {
+          "sid": "E092",
+          "url": "99c1fa65104f3ecb412e7b11d03a84c825790c16499ae82787474c56c307c663",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "DataONE resolve 对象端点"
+        },
+        {
+          "sid": "E093",
+          "url": "d7007030afbb66524f8c78841d2edd7fa2dd10d29606f73caf9825f5b4b37374",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "BLM 缩略图内容端点"
+        },
+        {
+          "sid": "E094",
+          "url": "9b4a5dd9d3a70be7f5a85868edba2f86f41c7c605f3c7d0fbc3d20e4cb19d129",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "DataONE resolve 对象端点"
+        },
+        {
+          "sid": "E095",
+          "url": "165b033e6a41a54af4a36d6332aba3bdb7107c5a9d83dba0650a1ab121f18786",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "DataONE resolve 对象端点"
+        },
+        {
+          "sid": "E096",
+          "url": "1bf6708da1f00185201075d07dd67efd5bf747ff8aabfee5575a848bd3dbadcb",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": ".lpk 文件"
+        },
+        {
+          "sid": "E097",
+          "url": "d3e69d75d2df5d150a3d92bdaab272cf40ac7c7d7d39cb6af8c218d95c7435f6",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "ScienceBase file 端点"
+        },
+        {
+          "sid": "E098",
+          "url": "c95ed0a63f6ece34c010c8bf55ec4b85cd50c2cd123dff6372e93e7e03a51f45",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "DataONE resolve 对象端点"
+        },
+        {
+          "sid": "E099",
+          "url": "722dd1d3e181818fe103886611a16e6ecbdef72988991d8859bcd72c9917c7e2",
+          "gold": "需交互",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "OGC WCS GetCapabilities 服务端点"
+        },
+        {
+          "sid": "E100",
+          "url": "b386c4cd5898adc58c1a2473f6a36b19766b1b7e7635bb52fdecafe7083263d6",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "ScienceBase file 端点"
+        },
+        {
+          "sid": "E101",
+          "url": "0eac8789f22276fa6c2f5125dd766bc185ff299e5fc7da7c86c3a7be1b58cf33",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "DataONE resolve 对象端点"
+        },
+        {
+          "sid": "E102",
+          "url": "cf4cd326463cad851adfb1f9b467291e1c3a1ab8ad82c7417f5fe1d02a699388",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "DataONE resolve 对象端点"
+        },
+        {
+          "sid": "E103",
+          "url": "cd4e684d6c8b9bb3c1828cfac13a029e87ab5d079235319dd866ca04b0fd000b",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "DataONE resolve 对象端点"
+        },
+        {
+          "sid": "E104",
+          "url": "74602f70ccb51ebe08f7fd30ba170fb3c4d9c2e68b3cc95dda9f90dede709f0c",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "ScienceBase file 端点"
+        },
+        {
+          "sid": "E105",
+          "url": "136433065725320e0d9e988b37bad08e3e502bf76e9cde63af6a70db47986388",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "ScienceBase file 端点"
+        },
+        {
+          "sid": "E106",
+          "url": "921c8c2516ac5908e53a8def39b08dd2e655da2a18384466ee309a58e4b61f3b",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "ScienceBase file 端点"
+        },
+        {
+          "sid": "E107",
+          "url": "e7469aa1d307a1f4d577cbf2f4c4e989ef99247ffd448e61438c70121c9aa471",
+          "gold": "需交互",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "OGC WFS GetCapabilities 服务端点"
+        },
+        {
+          "sid": "E108",
+          "url": "0fe62969c37ce64e8ad51ee739731179cb6b19ea451eb5cebf0dd52aaaff96be",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "BLM CSW getxml 记录端点"
+        },
+        {
+          "sid": "E109",
+          "url": "1689770182ddf1355af3b2058a4153e54d95a7b06223ab4cd71d5f949ba07602",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "DataONE resolve 对象端点"
+        },
+        {
+          "sid": "E110",
+          "url": "195385c8f0b838bd4a8fe201f84a66b92855c6b2858667cd1089e761aa319a57",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "DataONE resolve 对象端点"
+        },
+        {
+          "sid": "E111",
+          "url": "2ccd7378570206e0cea3c89eed761284ab21b5ad9f1b2576bd5f2b0c25878eb7",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "DataONE resolve 对象端点"
+        },
+        {
+          "sid": "E112",
+          "url": "4cc26b98c2c28b30d6e721202bd6bf96f3441e3e7557482cc62f6b6c9c9990a3",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "DataONE resolve 对象端点"
+        },
+        {
+          "sid": "E113",
+          "url": "4527b65cab8e80b64f4706057f52e02778797f3bdcc0230749a39a7923e1b19d",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "ScienceBase file 端点"
+        },
+        {
+          "sid": "E114",
+          "url": "40e10090dfb362872a10dddc3365423d449deed7ea801a15698cd418e7d02597",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "DataONE resolve 对象端点"
+        },
+        {
+          "sid": "E115",
+          "url": "83af513c5d280f645562abaf1db2754213641b5bae1fabaa395939836a9edb03",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "DataONE resolve 对象端点"
+        },
+        {
+          "sid": "E116",
+          "url": "44cda21d11a476c9560dbdec71fc46f590b36f05415d2c9dd2188d897f780b91",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "DataONE resolve 对象端点"
+        },
+        {
+          "sid": "E117",
+          "url": "2ca80484c8aba4728fdb9a157a257cb06738d12dc0aa3d7448ad92a7891aea50",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "DataONE resolve 对象端点"
+        },
+        {
+          "sid": "E118",
+          "url": "45049de531318453d64b6d0bbc6a0ecaf2ceef94d41f1a007a9b67be2ba2d08e",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "DataONE resolve 对象端点"
+        },
+        {
+          "sid": "E119",
+          "url": "8a5904fe4f3d05eb0f613500c527ca30ae3d219319efc0869df7bbdf6f16f051",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "ScienceBase file 端点"
+        },
+        {
+          "sid": "E120",
+          "url": "80db44ffaa8801871fff516cb2f4aac92afebe5c8636e99c9c043d8e60cbb693",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "DataONE resolve 对象端点"
+        },
+        {
+          "sid": "E121",
+          "url": "245628847ef6321487cd36f1217ca1ea6231aa942a2541c3369f2c3b8d9acc27",
+          "gold": "需交互",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "OGC WMS GetCapabilities 服务端点"
+        },
+        {
+          "sid": "E122",
+          "url": "26a8ce142c1a0687904f55e863aa12068d0ee3dd7499c5c38b03a4fa1d5d2241",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "ScienceBase file 端点"
+        },
+        {
+          "sid": "E123",
+          "url": "046c62f0c44f062f2a3e964a2902f222b546b961f6dc6bef827a003c4a3477d0",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "ScienceBase file 端点"
+        },
+        {
+          "sid": "E124",
+          "url": "891bab6ea65e12e3d9339d28ef57f1830cccc3b5eaf54ecb2b3a68975854234f",
+          "gold": "需交互",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "ArcGIS REST/OGCFeatureServer 服务端点"
+        },
+        {
+          "sid": "E125",
+          "url": "75303bc6c4d180c304ed58ef920bfe1d63ccdd2c2c8c06e2d0ac90d8caee597c",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "ScienceBase file 端点"
+        },
+        {
+          "sid": "E126",
+          "url": "57ae8089b74e17d5d26fc7028a789133e6b57d42b6cdc169648f17c38c833573",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "ScienceBase file 端点"
+        },
+        {
+          "sid": "E127",
+          "url": "9553f2d5833de3151d59035827af90d434772c88de0a63d25b48e2d2ec90dc74",
+          "gold": "需交互",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "GeoServer GetLegendGraphic 服务端点"
+        },
+        {
+          "sid": "E128",
+          "url": "ecda6e65d735d636ada71079f75d753abbfbcc0d47a5a8e79595df1488c02bd6",
+          "gold": "需交互",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "OGC WFS GetCapabilities 服务端点"
+        },
+        {
+          "sid": "E129",
+          "url": "2af94fc059aaf49a3b2513efc6b7571d69987fff422bf9d5b547ff79f635006b",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "DataONE resolve 对象端点"
+        },
+        {
+          "sid": "E130",
+          "url": "08c09c27cd168767ea4633501599f568ac1376f89159088507cb8f32b5257aff",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "DataONE resolve 对象端点"
+        },
+        {
+          "sid": "E131",
+          "url": "c05814806a1a4b7ff6d78231106cf27bbf2f1e83cf805209596846ff07d10693",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "DataONE resolve 对象端点"
+        },
+        {
+          "sid": "E132",
+          "url": "7d710722684601bddaf4965ab47aba757e5bd7536ddd2b0e359b0c34513be109",
+          "gold": "需交互",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "ArcGIS REST FeatureServer 服务端点"
+        },
+        {
+          "sid": "E133",
+          "url": "d38c938f66fb575a6f7b04645e296162dc957bb95e774e55c291fda6c10c516e",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "DataONE resolve 对象端点"
+        },
+        {
+          "sid": "E134",
+          "url": "7541e947cf8b2f3a093c542f7b39deabd106beb14573ff8cf6271f574c818344",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "DataONE resolve 对象端点"
+        },
+        {
+          "sid": "E135",
+          "url": "94a24fe0ce6123abf9f621e51beb80d341733794bcd6464d0cd5ac0503c17a4e",
+          "gold": "需交互",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "GeoServer WCS GetCoverage 服务端点"
+        },
+        {
+          "sid": "E136",
+          "url": "2c83d75073172c30e80e6a66481b293717ddc89d6cd9bfd8c0a0ccc4274bebb8",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "ScienceBase file 端点"
+        },
+        {
+          "sid": "E137",
+          "url": "520815c532f01a24c3b4ed1d8c66f459fb6a95072ec1c19e7b0f9dc75f02592b",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "ScienceBase file 端点"
+        },
+        {
+          "sid": "E138",
+          "url": "b67cabe137c03ef9dbd7fb07b481c11bfd9283b2f4e30beb09151aba3ddab483",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "DataONE resolve 对象端点"
+        },
+        {
+          "sid": "E139",
+          "url": "9715cd03bfc3ab1da24c24f1afea2311b81b766f29002de5e2c563ed3cd05447",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "BLM 缩略图内容端点"
+        },
+        {
+          "sid": "E140",
+          "url": "0363602ddfaab781e6add84dfbcc914867e2ada68ad948b21438c7cc778ac8d4",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "DataONE resolve 对象端点"
+        },
+        {
+          "sid": "E141",
+          "url": "518caa638fb247efdeddf327e3a7d50ac631d25a62ad90e29f8ba35cccfb8e68",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "DataONE resolve 对象端点"
+        },
+        {
+          "sid": "E142",
+          "url": "e2d45920d3f979dc83622c7d6bf249151426e6f5d09b4df13b298b7c0b8275f5",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "DataONE resolve 对象端点"
+        },
+        {
+          "sid": "E143",
+          "url": "c2c765dc147653f4a99b540a64067fdf52ff7730e33b0267b05e1907db6b269f",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "DataONE resolve 对象端点"
+        },
+        {
+          "sid": "E144",
+          "url": "a59a3f62d378a2906efb17eeb2f39f83e9758138dd383b5be2d38adb7b2d977d",
+          "gold": "可直接下载",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "ScienceBase file 端点"
+        },
+        {
+          "sid": "E145",
+          "url": "f161f12308ceb3ea065e6b8b84f0fefd325167c7a5353ff5b4246c154436abfa",
+          "gold": "需交互",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "Viareggio WMS 服务端点"
+        },
+        {
+          "sid": "E146",
+          "url": "f2a9dbb26ee06b89aee41a3d3c40d7cf12f7fa33ccd6cfa65ce2907d99d177a8",
+          "gold": "需认证",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "EBSCO 登录页"
+        },
+        {
+          "sid": "E148",
+          "url": "84d93af41354610445218e77d6900e6bfec462725c2cc2b726fa5568265e450f",
+          "gold": "需认证",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "EBSCO 登录页"
+        },
+        {
+          "sid": "E149",
+          "url": "1912d8e1293dd1f852545554c9f35c8b62901f43024511cf01f4d10c6d7cf4a8",
+          "gold": "需认证",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "authentication 路径登录动作"
+        },
+        {
+          "sid": "E150",
+          "url": "982ccc44f0cf4f2348af549d7fb8adf8f15f96e643a92dd3b4d1356abc95b7f7",
+          "gold": "需认证",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "EBSCO 登录页"
+        }
+      ],
+      "v1.1": [
+        {
+          "sid": "E072",
+          "url": "169d6b7d37f9d687b46374fe9a70fe5d91d307273d6be006bbb6c09e32c07990",
+          "gold": "需交互",
+          "pred": "链接畸形",
+          "rule": "U02",
+          "note": "网页归档页，路径内嵌原 URL 属合法写法"
+        },
+        {
+          "sid": "E073",
+          "url": "73f07d7b2b6158a7c9b5c5c15adabdd1ef5ef3e6cc58241ee6c3317eb8a203d0",
+          "gold": "需交互",
+          "pred": "链接畸形",
+          "rule": "U02",
+          "note": "网页归档页，路径内嵌原 URL 属合法写法"
+        },
+        {
+          "sid": "E075",
+          "url": "547ffd17102e7e6640f1df7797a2e13ca75eb719ad4cee48cd41313a48d3a5b4",
+          "gold": "需交互",
+          "pred": "链接畸形",
+          "rule": "U02",
+          "note": "网页归档页，路径内嵌原 URL 属合法写法"
+        },
+        {
+          "sid": "E090",
+          "url": "16fa7c8fe4164851fd6e57197b9a0461c1e1796229dfdc86fb3ce7e5e60d4c92",
+          "gold": "需交互",
+          "pred": "待核验",
+          "rule": "U06",
+          "note": "政府网站专题页"
+        }
+      ]
+    }
+  },
+  "format": {
+    "sample_size": 60,
+    "v1.0": {
+      "mapped_in_sample": 30,
+      "correct": 30,
+      "wrong": 0,
+      "precision": 1.0,
+      "wrong_ids": [],
+      "population": {
+        "non_missing": 24411,
+        "mapped": 22681,
+        "review": 1730,
+        "mapping_rate": 0.9291
+      }
+    },
+    "v1.1": {
+      "mapped_in_sample": 55,
+      "correct": 55,
+      "wrong": 0,
+      "precision": 1.0,
+      "wrong_ids": [],
+      "population": {
+        "non_missing": 24411,
+        "mapped": 24178,
+        "review": 233,
+        "mapping_rate": 0.9905
+      }
+    },
+    "unmapped_gold": [
+      "F33",
+      "F35",
+      "F37",
+      "F49",
+      "F51"
+    ]
+  },
+  "license": {
+    "sample_size": 55,
+    "v1.0": {
+      "correct": 31,
+      "wrong": 24,
+      "accuracy": 0.5636,
+      "mapped_gold": 40,
+      "mapped_correct": 25,
+      "mapped_recall": 0.625,
+      "wrong_items": [
+        {
+          "lid": "L26",
+          "gold": "OTHER-RESTRICTIONS",
+          "pred": "review"
+        },
+        {
+          "lid": "L27",
+          "gold": "CC-BY-3.0",
+          "pred": "review"
+        },
+        {
+          "lid": "L28",
+          "gold": "OTHER-RESTRICTIONS",
+          "pred": "review"
+        },
+        {
+          "lid": "L29",
+          "gold": "OTHER-RESTRICTIONS",
+          "pred": "review"
+        },
+        {
+          "lid": "L30",
+          "gold": "CC-BY-4.0",
+          "pred": "review"
+        },
+        {
+          "lid": "L31",
+          "gold": "CC-BY-4.0",
+          "pred": "review"
+        },
+        {
+          "lid": "L32",
+          "gold": "CC-BY-NC-4.0",
+          "pred": "review"
+        },
+        {
+          "lid": "L33",
+          "gold": "CC0-1.0",
+          "pred": "review"
+        },
+        {
+          "lid": "L34",
+          "gold": "OTHER-RESTRICTIONS",
+          "pred": "review"
+        },
+        {
+          "lid": "L35",
+          "gold": "OTHER-RESTRICTIONS",
+          "pred": "review"
+        },
+        {
+          "lid": "L36",
+          "gold": "CC-BY-4.0",
+          "pred": "review"
+        },
+        {
+          "lid": "L38",
+          "gold": "CC0-1.0",
+          "pred": "review"
+        },
+        {
+          "lid": "L39",
+          "gold": "CC-BY-NC-4.0",
+          "pred": "review"
+        },
+        {
+          "lid": "L40",
+          "gold": "OTHER-RESTRICTIONS",
+          "pred": "review"
+        },
+        {
+          "lid": "L41",
+          "gold": "OTHER-RESTRICTIONS",
+          "pred": "review"
+        },
+        {
+          "lid": "L42",
+          "gold": "CC-BY-NC-4.0",
+          "pred": "review"
+        },
+        {
+          "lid": "L43",
+          "gold": "CC0-1.0",
+          "pred": "review"
+        },
+        {
+          "lid": "L44",
+          "gold": "MIT",
+          "pred": "review"
+        },
+        {
+          "lid": "L45",
+          "gold": "MIT",
+          "pred": "review"
+        },
+        {
+          "lid": "L46",
+          "gold": "CC0-1.0",
+          "pred": "review"
+        },
+        {
+          "lid": "L47",
+          "gold": "OTHER-RESTRICTIONS",
+          "pred": "review"
+        },
+        {
+          "lid": "L48",
+          "gold": "CC0-1.0",
+          "pred": "review"
+        },
+        {
+          "lid": "L49",
+          "gold": "CC-BY-4.0",
+          "pred": "review"
+        },
+        {
+          "lid": "L50",
+          "gold": "OTHER-RESTRICTIONS",
+          "pred": "review"
+        }
+      ],
+      "population": {
+        "non_empty": 6325,
+        "mapped": 2474,
+        "zero_support_note": null,
+        "states": {
+          "placeholder": 1156,
+          "review": 2689,
+          "mapped": 2474,
+          "explicit_unrestricted": 6,
+          "undeclared": 13675
+        },
+        "recognized": 3636,
+        "recognized_rate": 0.5749
+      }
+    },
+    "v1.1": {
+      "correct": 55,
+      "wrong": 0,
+      "accuracy": 1.0,
+      "mapped_gold": 40,
+      "mapped_correct": 40,
+      "mapped_recall": 1.0,
+      "wrong_items": [],
+      "population": {
+        "non_empty": 6325,
+        "mapped": 3909,
+        "zero_support_note": "other_restrictions",
+        "states": {
+          "placeholder": 1168,
+          "other_restrictions": 884,
+          "mapped": 3909,
+          "review": 358,
+          "explicit_unrestricted": 6,
+          "undeclared": 13675
+        },
+        "recognized": 5967,
+        "recognized_rate": 0.9434
+      }
+    }
+  },
+  "transitions_v10_v11": {
+    "transitions": {
+      "需交互 -> 可直接下载": 24911,
+      "待核验 -> 可直接下载": 21553,
+      "待核验 -> 需交互": 4024,
+      "可直接下载 -> 可直接下载": 69,
+      "待核验 -> 需认证": 4
+    },
+    "new_rules": {
+      "U09": 45338,
+      "U10": 4024,
+      "U04": 1195,
+      "U03": 4
+    }
+  }
+}
